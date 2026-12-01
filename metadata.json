@@ -1,0 +1,6 @@
+{
+  "name": "FormForge",
+  "description": "Precision body scan analysis, personalized fat-loss and muscle-building workouts, tailored macro diet plans, and Google Calendar & Tasks training sync.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
